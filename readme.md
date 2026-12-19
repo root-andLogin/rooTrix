@@ -1,4 +1,4 @@
-# 🦉RooTrix v1.0
+# 🦉RooTrix v1.0     |    RooTrix  V2.0
 
 > AI Pentest Agent — Tkinter Edition
 > A desktop penetration-testing assistant with an animated intro, live dashboard,
