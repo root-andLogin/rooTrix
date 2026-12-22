@@ -5,7 +5,7 @@ STRIX-LITE v2.0 — AI Pentest Agent (Tkinter Edition)
 Author   : root_andLogin
 Features:
   - Animated radar splash screen
-  - 5 switchable dark themes (full UI rebuild)
+  - 5 switchable dark themes (full UI rebuild) 
   - Dark dashboard: stat cards, donut chart, severity bars, risk-trend line
   - Standard scan (headers, TLS, common paths) + DEEP scan
     (subdomains, nmap, .env hunt, API audit, WAF/403 bypass, crawler)
@@ -20,7 +20,9 @@ Features:
 DISCLAIMER: Only scan targets you are explicitly authorized to test.
 """
 
-import os
+
+# before uing this tool, kindly be aware of this modules and their functionality.
+import os  
 import csv
 import re
 import json
