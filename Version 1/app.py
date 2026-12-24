@@ -81,7 +81,7 @@ CHECKS = {
         "severity": "MEDIUM", "cvss_hint": 5.9,
         "remediation": "Add header: Strict-Transport-Security: max-age=31536000; includeSubDomains",
         "cve_search": None,
-    },
+    }, 
     "missing_csp": {
         "name": "Missing Content-Security-Policy",
         "desc": "No CSP header defined. Increases exposure to XSS and data-injection attacks.",
